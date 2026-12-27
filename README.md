@@ -5,7 +5,7 @@ Official [Agent Skills](https://agentskills.io) for discovering, pricing, and ca
 ## One-Line Installation
 
 ```bash
-npx skills add Kie-AI/skills
+npx skills add Kie-AI/agent-skills
 ```
 
 Or install directly from the Kie.ai edge discovery endpoint:
