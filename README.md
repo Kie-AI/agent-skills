@@ -20,6 +20,7 @@ npx skills add https://kie.ai
 |---|---|---|
 | **`kie-models`** | [`kie-models/SKILL.md`](./kie-models/SKILL.md) | Discover live models (`GET /api/v1/models`), inspect exact OpenAPI parameter schemas, check catalog pricing & 24h rolling success rates, and run image, video, Suno music, and speech tasks via `curl` or bundled `scripts/kie-cli.mjs` |
 | **`kie-chat-agents`** | [`kie-chat-agents/SKILL.md`](./kie-chat-agents/SKILL.md) | Configure **Codex CLI** (`/openai/v1`), **Claude Code** (`/anthropic`), and **Grok Build** against Kie.ai's native wire protocols, including local protocol-translation proxy recipes |
+| **`dtc-ad-factory`** | [`dtc-ad-factory/SKILL.md`](./dtc-ad-factory/SKILL.md) | Batch-produce 9:16 TikTok & Meta Reels AI UGC video ads with label-locked SKU first frames (`nano-banana-3`), natural UGC voiceovers (`google/gemini-3-8-flash-tts`), lip-synced 9:16 renders (`muse/video-2-0` / `omnihuman-2-0` / `happywan/video`), and royalty-free BGM (`ai-music-api/generate`) — full CLI & n8n kit at [Kie-AI/kie-dtc-ad-skill](https://github.com/Kie-AI/kie-dtc-ad-skill) |
 
 Chinese documentation is available under `references/zh-CN.md` inside each skill directory.
 
